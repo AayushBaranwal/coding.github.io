@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>CodeCraft - Learn to Code</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ✅ Link external CSS file -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <!-- NAVBAR -->
+        <header class="navbar">
+            <div class="logo">
+                <div class="logo-badge">{ }</div>
+                <div>
+                    <div class="logo-text-main">CodeCraft</div>
+                    <div class="logo-text-sub">Practice • Build • Launch</div>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="#courses">Courses</a>
+                <a href="#practice">Practice</a>
+                <a href="#community">Community</a>
+                <a href="#login" class="nav-cta">Sign in</a>
+            </nav>
+        </header>
+
+        <!-- HERO -->
+        <main class="hero">
+            <!-- LEFT -->
+            <section>
+                <div class="tag">
+                    <div class="tag-dot"></div>
+                    <span>Start coding today</span>
+                </div>
+
+                <h1 class="hero-title">
+                    Learn to <span>code</span> by building real projects.
+                </h1>
+
+                <p class="hero-subtitle">
+                    CodeCraft helps you master web development with hands-on projects, bite-sized lessons, and real-world coding challenges you can run in your browser.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#get-started" class="btn-primary">
+            Start free course
+            <span>→</span>
+          </a>
+                    <a href="#try-editor" class="btn-ghost">
+            Try online editor
+          </a>
+                </div>
+
+                <div class="hero-meta">
+                    <div class="meta-item">
+                        <span>120+</span> interactive lessons
+                    </div>
+                    <div class="meta-item">
+                        <span>15+</span> guided projects
+                    </div>
+                    <div class="meta-item">
+                        <span>24/7</span> doubt support
+                    </div>
+                </div>
+            </section>
+
+            <!-- RIGHT: CODE CARD -->
+            <aside class="code-card">
+                <div class="code-card-header">
+                    <div class="code-dots">
+                        <div class="code-dot"></div>
+                        <div class="code-dot"></div>
+                        <div class="code-dot"></div>
+                    </div>
+                    <div class="code-file">main.js • Live preview</div>
+                </div>
+
+                <pre>
+<span class="token-comment">// Build a simple greeting app</span>
+
+<span class="token-keyword">function</span> <span class="token-tag">greet</span>(<span class="token-attr">name</span>) {
+    <span class="token-keyword">return</span> <span class="token-string">`Hello, ${name} 👋`</span>;
+}
+
+<span class="token-keyword">const</span> <span class="token-attr">user</span> = <span class="token-string">"Ayush"</span>;
+<span class="token-keyword">console</span>.log(greet(user));</pre>
+            </aside>
+        </main>
+
+        <!-- COURSES SECTION -->
+        <section id="courses" class="section">
+            <h2 class="section-title">Popular learning paths</h2>
+            <p class="section-subtitle">
+                Follow a guided roadmap from beginner to job-ready developer.
+            </p>
+
+            <div class="course-grid">
+                <article class="course-card">
+                    <div class="course-tag">Beginner</div>
+                    <h3 class="course-title">HTML & CSS Essentials</h3>
+                    <p class="course-desc">
+                        Learn how to structure pages with HTML and style them beautifully with modern CSS.
+                    </p>
+                    <div class="course-meta">
+                        <span><strong>16</strong> lessons</span>
+                        <span>Projects: Portfolio, Blog</span>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <div class="course-tag">Core</div>
+                    <h3 class="course-title">Modern JavaScript</h3>
+                    <p class="course-desc">
+                        Master the fundamentals of JS, ES6+, DOM, and APIs by building interactive apps.
+                    </p>
+                    <div class="course-meta">
+                        <span><strong>22</strong> lessons</span>
+                        <span>Projects: Todo App</span>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <div class="course-tag">Career</div>
+                    <h3 class="course-title">Full-Stack with React & Spring Boot</h3>
+                    <p class="course-desc">
+                        Build real-world full-stack apps using React on the front and Java Spring Boot on the back.
+                    </p>
+                    <div class="course-meta">
+                        <span><strong>30</strong> lessons</span>
+                        <span>Projects: Dashboard, API</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <footer>
+            <span>© 2025 CodeCraft. All rights reserved.</span>
+            <span>
+        <a href="#privacy">Privacy</a> ·
+        <a href="#terms">Terms</a>
+      </span>
+        </footer>
+    </div>
+</body>
+
+</html>
